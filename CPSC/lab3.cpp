@@ -9,7 +9,7 @@ Purpose: To create a template for future labs
 
 #include <stdio.h>
 
-void main3() {
+void main300() {
 	float sum, num1, num2;
 
 	printf("Hello world!!");

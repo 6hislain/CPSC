@@ -140,6 +140,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="coffee_price.cpp" />
+    <ClCompile Include="lab10ex1.cpp" />
     <ClCompile Include="lab3.cpp" />
     <ClCompile Include="lab4.cpp" />
     <ClCompile Include="lab4ex1.cpp" />
@@ -154,6 +155,10 @@
     <ClCompile Include="lab7ex1.cpp" />
     <ClCompile Include="lab7ex2.cpp" />
     <ClCompile Include="lab7ex3.cpp" />
+    <ClCompile Include="lab8ex2.cpp" />
+    <ClCompile Include="lab9ex1.cpp" />
+    <ClCompile Include="lab9ex2.cpp" />
+    <ClCompile Include="lab9ex3.cpp" />
     <ClCompile Include="nestedForLoop.cpp" />
     <ClCompile Include="parking.cpp" />
   </ItemGroup>
